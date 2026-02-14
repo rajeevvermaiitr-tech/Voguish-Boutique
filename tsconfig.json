@@ -16,7 +16,7 @@
     "moduleResolution": "node",
     "resolveJsonModule": true,
     "isolatedModules": true,
-    "jsx": "preserve",
+    "jsx": "react-jsx",
     "plugins": [
       {
         "name": "next"
@@ -28,8 +28,11 @@
     "next-env.d.ts",
     ".next/types/**/*.ts",
     "**/*.ts",
-    "**/*.tsx"
-, "components/carousel.jsx", "pages/url.js", "components/sidebar.jsx"  ],
+    "**/*.tsx",
+    "components/carousel.jsx",
+    "pages/url.js",
+    "components/sidebar.jsx"
+  ],
   "exclude": [
     "node_modules"
   ]
